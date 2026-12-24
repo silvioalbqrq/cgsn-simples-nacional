@@ -1,5 +1,14 @@
 # Histórico de mudanças
 
+## 24/12/2026 (publicação e correção)
+
+- Site publicado em https://silvioalbqrq.github.io/cgsn-simples-nacional/ e
+  conferido ao vivo no mesmo dia: 15 cards (nº 185 a 199), busca funcionando,
+  visual no padrão dos sites irmãos e páginas internas completas.
+- Correção publicada em 24/12/2026: quebra de linha em URLs longas dentro
+  dos artigos (`.article a{overflow-wrap:anywhere}` no CSS), para a URL que
+  vazava do card em `fontes.html`.
+
 ## 24/12/2026
 
 - Criação do site local (ainda não publicado no GitHub), no mesmo visual do
