@@ -1,6 +1,6 @@
 # Resolução CGSN nº 196/2026 — Simples Nacional na transição do IBS/CBS: tabelas, receita, regime de caixa e documentos fiscais
 
-> Análise didática para estudo e leitura posterior, incluída em 24/12/2026. Sem inventar: texto da norma, interpretação e lacuna vêm separados.
+> Análise didática para estudo e leitura posterior, incluída em 24/12/2026 e atualizada em 27/12/2026 com roteiro prático, exemplos ilustrativos e leitura conjunta com a Resolução CGSN nº 199/2026. Sem inventar: texto da norma, interpretação e lacuna vêm separados.
 
 ## Ficha da resolução
 
@@ -30,6 +30,29 @@ Em linguagem simples, os blocos são estes:
 8. **Calendário futuro de opções**: cancelamento da opção/renúncia do regime regular em novembro (rodada de setembro) e maio (rodada de março); cancelamento da opção pelo Simples em novembro do ano da formalização.
 
 A resolução tem **duas datas de efeitos**: parte vale desde a publicação (24/11/2026) — justamente o fechamento de 2026 — e parte a partir de 01/01/2027. Essa divisão é o ponto mais importante para não errar o calendário.
+
+### Roteiro prático em uma página (incluído em 27/12/2026)
+
+Este roteiro traduz a resolução em providências. Ele não substitui o detalhamento da seção 2 nem presume dados de uma empresa específica. Onde a providência vem de norma posterior ou de orientação de sistema, isso está dito expressamente.
+
+| Momento | O que fazer | Conferir e não confundir |
+|---|---|---|
+| **Até 31/12/2026** | Confirmar se a apuração de 2026 foi pelo regime de caixa ou por competência. Se foi pelo caixa, levantar tudo o que foi vendido ou prestado até 31/12/2026 e ainda não foi recebido, inclusive parcelas não vencidas, para integrar a base de dezembro/2026. | Quem já estava na competência não tem esse fechamento. Guardar a relação dos valores para o recebimento em 2027 não ser tributado de novo. |
+| **Apurações de novembro e dezembro/2026** | Informar a folha de salários dos últimos 12 meses (FS12) para todas as atividades, quando o PGDAS-D pedir. | Ponto relacionado, fora do texto da nº 196: a orientação é do Portal do Simples Nacional, de 13/11/2026, para os períodos de apuração 11/2026 e 12/2026. Serve à formação das informações e alíquotas efetivas, inclusive para documentos fiscais. |
+| **Antes da primeira nota de 2027** | Atualizar ERP e emissor: tabelas por anexo e período, campos do documento fiscal, regime de apuração, condição de optante e percentuais e valores de crédito quando cabíveis. Apurar a faixa do mês da operação para o percentual efetivo do art. 60. | Não usar automaticamente a faixa do mês anterior nesse percentual. A regra histórica do crédito de ICMS da LC nº 123/2006, art. 23, § 2º, fala em mês anterior; por isso, validar no leiaute e no emissor qual campo e qual tributo estão sendo informados. |
+| **Durante o mês** | Tratar a emissão do documento fiscal como o marco normal da receita. Incluir juros moratórios, multas, demais importâncias cobradas como parte da operação e verbas de patrocínio na receita bruta, quando for o caso. Identificar à parte as receitas de contratos com a administração pública. | Adiantamento, por si, não antecipa a receita; vale o faturamento. Nota emitida antes da entrega ou da prestação antecipa o reconhecimento. Sem nota, ou com nota tardia, a receita conta na efetiva realização. |
+| **No fechamento mensal** | Confrontar documentos fiscais, receita segregada, receitas de órgão público e valores informados no PGDAS-D antes de transmitir. Se houver divergência de IBS/CBS entre nota e PGDAS-D, investigar a causa e corrigir a origem. | Para a apuração do Simples, prevalece o valor informado no PGDAS-D (art. 38-A, § 2º-A). Isso não dispensa corrigir documento ou declaração errados, nem resolve sozinho a apuração assistida. |
+| **Janeiro e fevereiro/2027** | Manter o calendário separado: efeitos escritos na nº 196 a partir de 01/01/2027, mas cobrança de CBS, novas alíquotas do IBS e Imposto Seletivo a partir de 01/03/2027, pelo marco posterior do STF e do Comunicado Conjunto. | Simples puro não optante pelo regime regular está excetuado de modificar procedimentos e destacar CBS/IBS até 28/02/2027. A composição do DAS de janeiro e fevereiro segue dependendo de ajuste normativo; não presumir a solução no ERP. |
+| **Até 31/03/2027** | Entregar a Defis do ano-calendário de 2026 pelo módulo do aplicativo PGDAS-D 2018. | É o módulo indicado no art. 144-F, não um módulo novo de 2027. |
+| **Até 05/04/2027** | Garantir autenticação gov.br nos níveis prata ou ouro para quem acessa os sistemas do Simples Nacional nessa forma. | A definição do código de acesso está na nº 196, mas a exigência só começa em 05/04/2027 por força da [Resolução CGSN nº 199/2026](resolucao-cgsn-199.md), art. 144-J. A nº 199 não detalha a credencial substituta até 04/04/2027, nem certificado digital e procuração neste ponto; confirmar nos sistemas. |
+| **MEI e comprador do regime regular** | Para o MEI, decidir entre DASN-Simei como documento fiscal, quando aplicável, e nota mensal consolidada até o último dia do mês para consumidor pessoa física sem CNPJ. Para quem compra de ME/EPP do Simples, parametrizar o crédito pelo valor cobrado e limitado ao efetivamente devido. | Compra de MEI, em regra, não gera crédito de IBS/CBS ao adquirente do regime regular, ressalvado o art. 169 da LC nº 214/2025. Não transformar destaque da nota em crédito automático sem conferir as condições legais. |
+
+**Exemplos ilustrativos, com valores inventados só para leitura:**
+
+- **Juros e multa:** mensalidade de R$ 2.000,00, multa de R$ 40,00 e juros de R$ 20,00 cobrados como parte da prestação formam receita bruta de R$ 2.060,00 a partir de 2027, e não apenas R$ 2.000,00.
+- **Receita na nota:** serviço faturado por R$ 7.500,00 em janeiro/2027 e pago em março/2027 entra, em regra, na apuração de janeiro, porque o marco é o faturamento. O pagamento de março não desloca a receita.
+- **Faixa do mês:** se a empresa muda de faixa no mês da operação, o percentual efetivo do art. 60 é calculado pela faixa desse mês. Por isso a faixa precisa estar definida antes da primeira nota com direito a crédito, e não só no fechamento.
+- **Nota contra PGDAS-D:** se os documentos somam IBS/CBS de R$ 120,00 e o PGDAS-D informa R$ 115,00, a apuração do Simples segue os R$ 115,00 declarados, mas a diferença de R$ 5,00 deve ser investigada antes da transmissão.
 
 ## 2. O que determina (detalhado)
 
@@ -64,6 +87,8 @@ Detalhamento:
 - **Devolução/cancelamento/desfazimento a partir de 01/01/2027** (§ 2º): produz os ajustes relativos ao **período de apuração original** (não ao mês da devolução).
 - **Contexto**: o regime de caixa deixa de ser admitido a partir de 01/01/2027 (LC nº 123/2006, art. 18, § 3º, na redação da LC nº 214/2025); o art. 144-C é a regra de saída. **Lacuna registrada**: o texto não traz exceção para cliente inadimplente nem regra de parcelamento do DAS de dezembro/2026; também não disciplina, neste artigo, como tratar valores que nunca forem recebidos além do ajuste por devolução/cancelamento/desfazimento do § 2º.
 
+**Na prática (roteiro incluído em 27/12/2026):** extrair o contas a receber em 31/12/2026 e separar, documento a documento, o que já tinha sido vendido ou prestado até essa data do que ainda é operação futura. Incluir parcelas vencidas e não vencidas do primeiro grupo na base de dezembro/2026, marcar cada título como já tributado nesse fechamento e acompanhar o recebimento em 2027 sem nova inclusão. Se houver devolução, cancelamento ou desfazimento em 2027, vincular o ajuste ao período original, e não simplesmente lançar como receita negativa do mês da devolução.
+
 #### 2.1.4 Art. 144-F da Resolução nº 140 — Defis do ano-calendário de 2026
 
 Texto literal:
@@ -73,6 +98,8 @@ Texto literal:
 - **Quem**: ME/EPP que tenha sido optante pelo Simples em 2026 (a redação alcança quem foi optante naquele ano, ainda que a situação em 2027 seja outra).
 - **Prazo**: até **31/03/2027**.
 - **Canal**: módulo do aplicativo **PGDAS-D 2018** (o módulo da sistemática anterior, não um módulo novo de 2027).
+
+**Na prática (roteiro incluído em 27/12/2026):** agendar a entrega com margem antes de 31/03/2027, reunir os dados socioeconômicos e fiscais de 2026 e testar o acesso ao módulo do PGDAS-D 2018 antes da última semana. Não confundir esse prazo com o fechamento mensal do PGDAS-D de janeiro a março/2027.
 
 ### 2.2 Art. 2º da Resolução nº 196 — alterações na Resolução nº 140/2018 com efeitos a partir de 01/01/2027
 
@@ -91,6 +118,8 @@ Texto literal:
 
 Leitura conjunta: a partir de 2027, o gatilho da receita no Simples é o **documento fiscal** (emissão), não o recebimento — coerente com o fim do regime de caixa. Emitir nota antes de entregar/prestar antecipa o reconhecimento; não emitir (ou emitir tarde) não adia, porque o § 8º, II, manda reconhecer na efetiva realização.
 
+**Na prática (roteiro incluído em 27/12/2026):** revisar o cadastro de receitas do ERP para que juros moratórios, multas e demais importâncias cobradas como parte da operação não fiquem fora da receita bruta, e para que verbas de patrocínio tenham tratamento próprio. Criar uma conferência mensal entre notas emitidas, notas complementares e de débito, adiantamentos recebidos e operações realizadas sem documento ou com documento tardio. Em contratos de mensalidade, aluguel ou prestação continuada, o encargo de atraso precisa chegar ao fechamento junto com a parcela principal. O trecho "como parte do valor da operação ou da prestação" deve ser aplicado ao caso concreto com o contador; esta página não transforma encargo de natureza diversa em receita automaticamente.
+
 #### 2.2.2 Art. 6º, § 1º-B, da Resolução nº 140 — cancelamento da opção pelo Simples
 
 A opção pelo Simples poderá ser cancelada, em caráter irretratável, de **01 a 30 de novembro** do ano-calendário da formalização. É a janela permanente (efeitos a partir de 2027), distinta da janela específica de 2026 fixada pela Resolução CGSN nº 194/2026 (03/11 a 20/12/2026, para as opções de ingresso em 2027).
@@ -104,6 +133,8 @@ A opção pelo Simples poderá ser cancelada, em caráter irretratável, de **01
 - **§ 4º**: não altera os **valores fixos mensais de IBS e CBS do MEI** optante pelo Simei, cuja arrecadação e distribuição seguem as regras específicas da LC nº 123/2006 e da Resolução nº 140.
 - **§ 5º**: aplica-se a essas receitas a regra de reconhecimento do art. 2º, § 8º (faturamento/documento fiscal).
 
+**Na prática (roteiro incluído em 27/12/2026):** marcar no cadastro quais clientes são administração pública direta, autarquia ou fundação pública, e de qual ente federativo, antes do fechamento. Separar essas receitas já na emissão e na segregação, para a identificação adicional não depender de memória no PGDAS-D. Quando invocar a exceção, documentar os dois requisitos cumulativos, aquisição presencial e dispensa de licitação. Não aplicar redutor de alíquota só porque a receita foi identificada.
+
 #### 2.2.4 Art. 21, III, da Resolução nº 140 — percentual efetivo e limite do ISS
 
 O percentual efetivo de cada tributo é calculado multiplicando a alíquota efetiva pelo percentual de repartição dos Anexos I a V, observado, quanto ao ISS, o **limite máximo** fixado nos Anexos; a diferença decorrente desse limite é **distribuída proporcionalmente entre os tributos federais e o IBS** da mesma faixa de receita bruta anual. (É a regra de repartição que acompanha a queda gradual do teto do ISS na transição — ver 2.3.)
@@ -116,7 +147,9 @@ O percentual efetivo de cada tributo é calculado multiplicando a alíquota efet
 - **Art. 40-D, § 2º — cancelamento da opção/renúncia do regime regular**: poderá ser cancelada, em caráter irretratável:
   - **I** — de **01 a 30 de novembro** do ano da formalização, para o prazo do inciso I do caput (rodada de setembro, efeitos no semestre seguinte iniciado em janeiro);
   - **II** — de **01 a 31 de maio** do ano da formalização, para o prazo do inciso II do caput (rodada de março, efeitos a partir de julho).
-- **Art. 45-B, parágrafo único — confissão de dívida**: se o valor do recolhimento referido no caput for informado no PGDAS-D para reduzir tributos devidos, a confissão de dívida de IBS e CBS corresponde aos valores apurados **antes** da dedução. (O caput do art. 45-B não é transcrito — lacuna de leitura sem a consolidada.)
+- **Art. 45-B, parágrafo único — confissão de dívida**: se o valor do recolhimento referido no caput for informado no PGDAS-D para reduzir tributos devidos, a confissão de dívida de IBS e CBS corresponde aos valores apurados **antes** da dedução. (O caput do art. 45-B não é transcrito — lacuna de leitura sem a consolidada.) **Atualização de 27/12/2026:** a [Resolução CGSN nº 199/2026](resolucao-cgsn-199.md) revogou esse parágrafo único e deu nova disciplina ao art. 45-B, §§ 1º e 2º; ler o ponto já pela redação da nº 199.
+
+**Na prática (roteiro incluído em 27/12/2026):** antes de transmitir o PGDAS-D, bater o total de IBS/CBS destacado nos documentos com o total informado na declaração e registrar a causa de qualquer diferença. A prevalência do PGDAS-D define a apuração do Simples, mas não é autorização para deixar nota errada sem correção. Antes de retificar para reduzir débito, verificar se o período já foi parcelado com deferimento ou enviado à PGFN ou ao CGIBS, porque a retificação pode não produzir o efeito esperado nesses casos.
 
 #### 2.2.6 Art. 48 da Resolução nº 140 — competência de cobrança
 
@@ -127,6 +160,8 @@ Nova redação dos incisos: cobrança pela **RFB** (I, exceto II a IV); pela **P
 - **§ 4º**: pessoas jurídicas (e equiparadas) em operações sujeitas ao **regime regular** do IBS/CBS (LC nº 214/2025) terão direito a **crédito de IBS e CBS** sobre aquisições de bens materiais ou imateriais, inclusive direitos, e de serviços de **ME ou EPP optante pelo Simples**, em montante **equivalente ao cobrado** por meio do regime único. Fundamento: LC nº 123/2006, art. 23, § 1º-A.
 - **§ 7º — limite e condições**: o crédito fica **limitado ao valor do IBS e da CBS efetivamente devido** na operação sob o Simples, e sua apropriação é condicionada ao art. 47, caput e § 3º, observado o art. 48, ambos da LC nº 214/2025.
 - **§ 8º — MEI não gera crédito (regra)**: operações ou prestações realizadas por **MEI optante pelo Simei não conferem** ao adquirente/tomador contribuinte do regime regular direito a crédito de IBS/CBS, **ressalvado** o art. 169 da LC nº 214/2025.
+
+**Na prática (roteiro incluído em 27/12/2026):** no cadastro de fornecedores, separar ME/EPP optante pelo Simples, MEI do Simei e fornecedor do regime regular. Para compra de ME/EPP, conferir o valor cobrado pelo regime único e o limite do IBS/CBS efetivamente devido, além das condições dos arts. 47 e 48 da LC nº 214/2025, antes de apropriar crédito. Para compra de MEI, a parametrização padrão é não creditar, salvo hipótese expressa do art. 169 da LC nº 214/2025 confirmada no caso.
 
 #### 2.2.8 Art. 59 da Resolução nº 140 — documento fiscal da ME/EPP
 
@@ -142,6 +177,8 @@ Nova redação dos incisos: cobrança pela **RFB** (I, exceto II a IV); pela **P
 - **§ 7º — devolução a não optante**: emissão de documento fiscal eletrônico com o código de tributação aplicável, referenciando o documento da operação original, com base e tributos informados exclusivamente nos campos próprios, conforme Notas Técnicas e manuais, observado o art. 67.
 - **§ 8º — documento fiscal de entrada** (operação do art. 5º, XII): base e tributos informados exclusivamente nos campos estruturados do arquivo digital, conforme Notas Técnicas e manuais, ressalvado o § 4º.
 
+**Na prática (roteiro incluído em 27/12/2026):** pedir ao ERP ou emissor uma nota de teste por tipo de operação e conferir, campo a campo, condição de optante, regime de apuração e opção pelo regime regular quando aplicável, impossibilidade de crédito de IPI, direito a crédito de ICMS, IBS e CBS com percentuais e valores, e impedimento de recolher ICMS, ISS e IBS pelo Simples quando for o caso. Testar também devolução a não optante, documento de entrada e hipótese de responsável ou substituto tributário, se a empresa tiver essas operações. Guardar o XML ou a representação do teste aprovado para comparar com a primeira nota real de 2027.
+
 #### 2.2.9 Art. 59-A da Resolução nº 140 — optante pendente emite como optante pendente
 
 A ME/EPP com opção pelo Simples **pendente** por discussão administrativa ou judicial que possa resultar em inclusão retroativa (ainda que futura e incerta) deverá emitir os documentos fiscais eletrônicos com preenchimento dos campos próprios do Simples, **como optante pendente, a partir do início do período abrangido pela opção**. Conecta-se à definição de "optante pendente" do art. 2º, VII (2.2.1).
@@ -149,6 +186,8 @@ A ME/EPP com opção pelo Simples **pendente** por discussão administrativa ou 
 #### 2.2.10 Art. 60 da Resolução nº 140 — alíquota para o crédito na nota
 
 A ME/EPP optante que emitir nota fiscal com direito ao crédito dos §§ 1º e 4º do art. 58 utilizará a alíquota correspondente ao **percentual efetivo** calculado com base na **faixa de receita bruta no mercado interno** a que estiver sujeita **no mês da operação** (art. 21, III e IV), observado o art. 22, § 2º.
+
+**Na prática (roteiro incluído em 27/12/2026):** fechar a faixa do mês antes da primeira nota com direito a crédito e travar essa informação no emissor para o mês da operação. Se o RBT12 cruzar um limite de faixa, não reaproveitar automaticamente o percentual do mês anterior para esse campo. Como a regra histórica do crédito de ICMS da LC nº 123/2006, art. 23, § 2º, menciona a faixa do mês anterior, a conferência deve ser por campo e por tributo no leiaute vigente, sem presumir que um percentual serve para todos.
 
 #### 2.2.11 Arts. 68 e 68-A da Resolução nº 140 — documento inidôneo e operação desacobertada
 
@@ -162,6 +201,8 @@ Acrescenta ao art. 106-C (criado pela Resolução CGSN nº 195/2026) o parágraf
 > "Parágrafo único. Na hipótese de emissão de documento fiscal nos termos dos arts. 106, 106-A e 106-B, o MEI poderá emitir mensalmente, até o último dia do mês da operação, de forma consolidada, documento fiscal relativo às vendas ou prestações de serviços realizadas para consumidor final pessoa física não inscrita no CNPJ, dispensada a identificação individual dos adquirentes ou tomadores no documento fiscal consolidado."
 
 Ou seja, para o mesmo recorte da DASN-Simei como documento fiscal, o MEI que preferir emitir documento pode fazê-lo **uma vez por mês, de forma consolidada, até o último dia do mês da operação, sem identificar cada cliente**. Efeitos a partir de 01/01/2027 (art. 2º da nº 196).
+
+**Na prática (roteiro incluído em 27/12/2026):** manter controle diário das vendas e prestações a consumidor final pessoa física sem CNPJ, separado das operações com pessoa jurídica ou com identificação exigida por outra regra. No fim do mês, somar o recorte consolidável e emitir até o último dia, guardando a memória da soma. A consolidação dispensa identificar cada adquirente no documento consolidado; não dispensa o controle interno que prova o total.
 
 #### 2.2.13 Arts. 131 e 138 da Resolução nº 140 — ajustes de alcance e de créditos
 
@@ -197,6 +238,8 @@ O art. 3º dá **nova redação integral aos Anexos I a V** da Resolução nº 1
 - **Limite do ISS efetivo (Anexos III e IV)**: o teto da parcela do ISS acompanha a transição — 5% da receita em 2027–2028, caindo para 4,5% (2029), 4% (2030), 3,5% (2031) e 3% (2032), com a diferença redistribuída proporcionalmente entre tributos federais e IBS (regra do art. 21, III — ver 2.2.4). **Registro de método**: os percentuais de teto por ano são a leitura das tabelas/notas dos anexos; confira sempre a nota da tabela do anexo aplicável antes de calcular.
 
 **Advertência de uso**: percentual de partilha **não é alíquota sobre a receita**; é a fatia de cada tributo dentro do valor do DAS calculado pela alíquota efetiva. Confundir os dois é o erro mais comum na leitura dessas tabelas.
+
+**Na prática (roteiro incluído em 27/12/2026):** versionar as tabelas no ERP por anexo e por período, com data de início e fim de vigência, e rodar um cálculo de teste em cada anexo usado pela empresa. Não carregar a nº 196 isoladamente: a [Resolução CGSN nº 199/2026](resolucao-cgsn-199.md) substituiu a tabela do Anexo I a partir de 2029 e o Anexo V trazidos pela nº 196. Em serviços dos Anexos III e IV, testar também o limite do ISS e a redistribuição da diferença. Se o sistema mostrar percentual de partilha como se fosse alíquota sobre a receita, corrigir a parametrização antes de emitir ou apurar.
 
 ### 2.4 Art. 4º da Resolução nº 196 — nova redação do art. 9º da Resolução CGSN nº 190/2026
 
@@ -275,7 +318,10 @@ Texto literal:
 | Nota mensal consolidada do MEI | até o último dia do mês da operação (a partir de 2027) | Art. 106-C, parágrafo único, da Resolução nº 140 |
 | Cancelamento da opção pelo Simples (regra permanente) | 01 a 30 de novembro do ano da formalização | Art. 6º, § 1º-B, da Resolução nº 140 |
 | Cancelamento da opção/renúncia do regime regular | 01 a 30 de novembro (rodada de setembro) e 01 a 31 de maio (rodada de março) | Art. 40-D, § 2º, da Resolução nº 140 |
-| Tabelas de partilha | 2027–2028; 2029; 2030; 2031; 2032; 2033 | Art. 3º (Anexos I a V) |
+| Tabelas de partilha | 2027–2028; 2029; 2030; 2031; 2032; 2033 | Art. 3º (Anexos I a V), com Anexo I a partir de 2029 e Anexo V substituídos pela Resolução nº 199/2026 |
+| Folha de salários dos últimos 12 meses no PGDAS-D | Períodos de apuração 11/2026 e 12/2026, para todas as atividades | Ponto relacionado: Portal do Simples Nacional, notícia de 13/11/2026; não é dispositivo da nº 196 |
+| Cobrança de CBS, novas alíquotas do IBS e Imposto Seletivo | 01/03/2027, com tributos e escriturações atuais até 28/02/2027 | Marco posterior: homologação no STF de 21/12/2026 e Comunicado Conjunto RFB/CGIBS de 23/12/2026 |
+| Autenticação gov.br prata ou ouro exigida | Somente a partir de 05/04/2027 | Definição na nº 196; exigência postergada pela Resolução nº 199/2026, art. 144-J da Resolução nº 140 |
 
 ## 5. O que NÃO muda / limites
 
@@ -297,22 +343,49 @@ Texto literal:
 - **Resolução CGSN nº 190/2026** — primeira adaptação ao IBS/CBS (agosto/2026). A nº 196 a revisa: altera seu art. 9º (efeitos imediatos dos arts. 144-D e 144-E da Resolução nº 140), revoga alterações suas que são reescritas e revoga seu art. 6º. Quem estudou a nº 190 precisa reler os pontos substituídos.
 - **Resolução CGSN nº 194/2026** — calendário das opções para 2027 (Simples até 15/10/2026; regime regular até 30/10/2026; cancelamentos até 20/12/2026). A nº 196 não reabre essas janelas; fixa as janelas permanentes futuras.
 - **Resolução CGSN nº 195/2026** — criou o art. 106-C (DASN-Simei como documento fiscal do MEI). A nº 196 acrescenta o parágrafo único (nota mensal consolidada) ao mesmo artigo.
+- **Resolução CGSN nº 199/2026** — leitura conjunta obrigatória do roteiro incluído em 27/12/2026: posterga a exigência de autenticação gov.br para 05/04/2027 (art. 144-J), substitui o parágrafo único do art. 45-B pelos §§ 1º e 2º, e troca a tabela do Anexo I a partir de 2029 e o Anexo V vindos da nº 196. Ver a [análise da Resolução nº 199/2026](resolucao-cgsn-199.md).
+- **Portal do Simples Nacional, notícia de 13/11/2026** — ponto operacional relacionado, fora do texto da nº 196: PGDAS-D atualizado para a Reforma Tributária, sem escolha entre caixa e competência a partir de 2027 e com informação da folha de salários dos últimos 12 meses para todas as atividades exclusivamente nos períodos de apuração de novembro e dezembro/2026.
 - **Comunicado Conjunto RFB/CGIBS de 23/12/2026 e homologação no STF (21/12/2026)** — ponto de atenção para o estudo: a Resolução nº 196 foi escrita no desenho de efeitos a partir de **01/01/2027**, mas o comunicado conjunto posterior fixou o início da **cobrança** de CBS, das novas alíquotas do IBS e do Imposto Seletivo em **01/03/2027**, mantendo tributos e escriturações atuais até 28/02/2027 e o destaque de CBS/IBS até essa data apenas em teste, com exceção expressa para o Simples puro não optante pelo regime regular. Esta análise **não afirma revogação** de dispositivos da Resolução nº 196 pelo comunicado: o que está em aberto é como os ajustes normativos anunciados vão tratar, entre outros pontos, a **composição do DAS de janeiro e fevereiro de 2027**. O fechamento do regime de caixa em dezembro/2026 (art. 144-C) e a Defis 2026 até 31/03/2027 não foram alterados pelo comunicado, até onde o texto dele permite afirmar.
 
-## 7. Checklist prático / de estudo
+## 7. Roteiro prático e checklist (atualizado em 27/12/2026)
+
+### Agora, no fechamento de 2026
 
 - [ ] Confirmar se a empresa apurou o Simples em 2026 pelo **regime de caixa** ou por **competência**. Só quem estava no caixa tem o fechamento do art. 144-C.
-- [ ] Se estava no caixa: levantar, em 31/12/2026, todos os valores não recebidos de operações realizadas até essa data (inclusive parcelas não vencidas) para a base de dezembro/2026; controlar o recebimento em 2027 para não tributar de novo; tratar devoluções/cancelamentos de 2027 como ajuste do período original.
+- [ ] Se estava no caixa: levantar, em 31/12/2026, todos os valores não recebidos de operações realizadas até essa data, inclusive parcelas não vencidas, para a base de dezembro/2026; marcar os títulos como já tributados; controlar o recebimento em 2027 para não tributar de novo; tratar devoluções, cancelamentos e desfazimentos de 2027 como ajuste do período original.
 - [ ] Se já estava na competência: registrar que o art. 144-C não cria providência nova, mas a receita de 2027 passa a ser reconhecida no documento fiscal (art. 2º, §§ 8º e 9º-A).
-- [ ] Agendar a **Defis 2026 até 31/03/2027** pelo módulo PGDAS-D 2018.
-- [ ] Revisar o momento de emissão dos documentos fiscais em 2027: emitir antes de entregar/prestar antecipa a receita; não emitir não adia (art. 2º, § 8º, II).
-- [ ] Incluir juros moratórios, multas e verbas de patrocínio no conceito de receita bruta, quando for o caso (art. 2º, § 4º, IV e V).
-- [ ] Se vende/presta serviço para órgão público: preparar a identificação adicional dessas receitas (art. 25-A) e verificar a exceção presencial + dispensa de licitação.
-- [ ] Conferir com o ERP/hub os campos do documento fiscal eletrônico (art. 59, § 4º): condição de optante, regime de apuração/regime regular, crédito de ICMS/IBS/CBS com percentuais e valores, impedimento de recolher ICMS/ISS/IBS pelo Simples.
-- [ ] Para quem compra de ME/EPP do Simples sendo do regime regular: parametrizar o crédito limitado ao efetivamente devido (art. 58, §§ 4º e 7º); para compra de MEI, regra de não crédito (art. 58, § 8º).
-- [ ] Usar as tabelas dos Anexos I a V **do período certo** (2027–2028, 2029, 2030, 2031, 2032, 2033) e não confundir percentual de partilha com alíquota sobre a receita.
-- [ ] Acompanhar o ato complementar sobre a composição do DAS de janeiro/fevereiro de 2027 após o Comunicado Conjunto de 23/12/2026, sem presumir a solução.
-- [ ] Anotar as janelas futuras: cancelamento da opção pelo Simples em novembro; cancelamento da opção/renúncia do regime regular em novembro (rodada de setembro) e maio (rodada de março).
+- [ ] Nas apurações de novembro e dezembro/2026, informar a **folha de salários dos últimos 12 meses (FS12)** para todas as atividades quando o PGDAS-D pedir, conforme orientação do Portal do Simples Nacional de 13/11/2026. É ponto relacionado, não dispositivo da nº 196.
+- [ ] Planejar o caixa do DAS de dezembro/2026 se o fechamento do regime de caixa concentrar receita nesse mês.
+
+### Antes da primeira nota e da primeira apuração de 2027
+
+- [ ] Atualizar ERP, hub e emissor com tabelas por anexo e período, já substituindo Anexo V e tabela do Anexo I a partir de 2029 pelas versões da Resolução nº 199/2026.
+- [ ] Rodar nota de teste e conferir os campos do art. 59, § 4º: condição de optante, regime de apuração e regime regular quando aplicável, crédito de IPI, crédito de ICMS, IBS e CBS com percentuais e valores, e impedimento de recolher ICMS, ISS e IBS pelo Simples quando for o caso.
+- [ ] Definir a **faixa do mês da operação** antes da primeira nota com direito a crédito e parametrizar o percentual efetivo do art. 60 sem reaproveitar automaticamente o mês anterior; validar campo e tributo no leiaute, diante da regra histórica do ICMS na LC nº 123/2006, art. 23, § 2º.
+- [ ] Revisar cadastros de receita para juros moratórios, multas, demais importâncias cobradas como parte da operação e verbas de patrocínio entrarem na receita bruta quando for o caso (art. 2º, § 4º, IV e V).
+- [ ] Marcar clientes que são administração pública direta, autarquia ou fundação pública, com o ente contratante, para identificar as receitas à parte desde a emissão (art. 25-A).
+
+### Durante o mês e no fechamento
+
+- [ ] Emitir o documento fiscal no momento correto: emitir antes de entregar ou prestar antecipa a receita; não emitir, ou emitir tarde, não adia o reconhecimento (art. 2º, § 8º, II).
+- [ ] Conferir adiantamentos, notas complementares e notas de débito contra a receita do mês, sem reconhecer adiantamento só pelo recebimento.
+- [ ] Separar receitas de contratos públicos e documentar a exceção apenas quando houver, cumulativamente, aquisição presencial e dispensa de licitação.
+- [ ] Bater documentos fiscais contra o PGDAS-D antes de transmitir. Havendo divergência de IBS/CBS, a apuração do Simples segue o PGDAS-D, mas a causa da diferença deve ser corrigida na origem.
+- [ ] Antes de retificar para reduzir débito, verificar parcelamento deferido, envio à PGFN e transferência do IBS ao CGIBS.
+- [ ] Usar as tabelas dos Anexos I a V **do período certo** e não confundir percentual de partilha com alíquota sobre a receita. Testar o limite do ISS nos Anexos III e IV, quando aplicável.
+
+### Prazos e marcos de 2027
+
+- [ ] Acompanhar o ajuste normativo da composição do DAS de janeiro e fevereiro/2027, sem presumir a solução. Cobrança de CBS/IBS só a partir de 01/03/2027, com exceção do Simples puro quanto a procedimentos e destaque até 28/02/2027.
+- [ ] Entregar a **Defis 2026 até 31/03/2027** pelo módulo do aplicativo PGDAS-D 2018.
+- [ ] Garantir **gov.br prata ou ouro até 05/04/2027** para quem acessa nessa forma e confirmar a credencial válida até 04/04/2027, ponto não detalhado pela Resolução nº 199/2026.
+- [ ] Anotar as janelas futuras: cancelamento da opção pelo Simples em novembro; cancelamento da opção ou renúncia do regime regular em novembro, na rodada de setembro, e em maio, na rodada de março.
+
+### MEI e quem compra do Simples
+
+- [ ] Para o MEI, controlar diariamente as vendas e prestações a consumidor final pessoa física sem CNPJ e, se optar pela nota mensal consolidada, emitir até o último dia do mês guardando a memória da soma.
+- [ ] Para quem compra de ME/EPP do Simples sendo do regime regular, parametrizar o crédito pelo valor cobrado e limitado ao efetivamente devido, com as condições da LC nº 214/2025.
+- [ ] Para compra de MEI, manter a regra padrão de não crédito de IBS/CBS, salvo hipótese expressa do art. 169 da LC nº 214/2025 confirmada no caso.
 
 ## 8. Efeito para empresa do Simples Nacional
 
@@ -329,4 +402,7 @@ Texto literal:
 - Ministério da Fazenda (gov.br) — notícia oficial "Comitê Gestor do Simples Nacional publica novas regras para o Simples Nacional e para a transição da Reforma Tributária", publicada em 24/11/2026 e atualizada em 03/12/2026: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria
 - Sistema de normas da Receita Federal (lista de Resoluções CGSN de 2026, para conferência de número, data e ementa): https://normas.receita.fazenda.gov.br/sijut2consulta/consulta.action?facetsExistentes=tipoAtoFacet&orgaosSelecionados=CGSN&tipoConsulta=formulario&tipoAtoFacet=Resolu%C3%A7%C3%A3o&optOrdem=Publicacao_DESC&p=1
 
-Consulta em 24/12/2026.
+- Diário Oficial da União — Resolução CGSN nº 199, de 18 de dezembro de 2026 (DOU de 22/12/2026, Edição 240-C, Seção 1 - Extra C, página 6), consultada para o roteiro prático de 27/12/2026 quanto ao gov.br a partir de 05/04/2027, ao art. 45-B e às tabelas substituídas: https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-199-de-18-de-dezembro-de-2026-752249777
+- Portal do Simples Nacional — notícia "PGDAS-D é atualizado para atender à Reforma Tributária a partir de novembro de 2026", de 13/11/2026, consultada para o roteiro prático de 27/12/2026 quanto à folha de salários dos últimos 12 meses nos períodos de apuração 11/2026 e 12/2026: https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=92a6104d-cbde-490c-9aa0-aebcca3d3310
+
+Consulta original em 24/12/2026. Roteiro prático, exemplos ilustrativos e fontes da Resolução nº 199/2026 e do Portal do Simples Nacional incluídos em 27/12/2026.

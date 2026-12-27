@@ -11,7 +11,7 @@ import html, re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://silvioalbqrq.github.io/cgsn-simples-nacional/'
-ATUALIZADO = '24/12/2026'
+ATUALIZADO = '27/12/2026'
 FEATURED = {186, 190, 196, 199}  # marcos do ano, card verde na inicial
 
 def inline(s):
@@ -217,7 +217,8 @@ def cards(items):
     out = []
     for it in items:
         cls = 'card featured' if it['num'] in FEATURED else 'card'
-        out.append(f'''<a class="{cls}" id="res-{it['num']}" href="{it['sub']}/{it['stem']}.html" data-search="{html.escape((it['title']+' '+it['ementa']).lower())}">
+        extra = ' roteiro prático pgdas-d gov.br regime de caixa folha fs12 defis' if it['num'] == 196 else ''
+        out.append(f'''<a class="{cls}" id="res-{it['num']}" href="{it['sub']}/{it['stem']}.html" data-search="{html.escape((it['title']+' '+it['ementa']+extra).lower())}">
 <div class="num">{it['num']}</div><h3>{html.escape(it['short'])}</h3>
 <p>{html.escape(it['ementa'])}</p>
 <div class="meta">{html.escape(it['data'])}</div>
