@@ -5,10 +5,9 @@ Site de estudo, no mesmo visual do
 e do [Manual de Emissão de DFe](https://silvioalbqrq.github.io/manual-emissao-dfe/),
 com análise didática e detalhada, para leitura posterior, de **todas as
 Resoluções do Comitê Gestor do Simples Nacional (CGSN) de 2026** até
-24/12/2026, com atualização de leitura em 27/12/2026: da **nº 185**, de 09/03/2026, à **nº 199**, de 18/12/2026
-(DOU extra de 22/12/2026) — 15 resoluções, série contínua, sem lacuna de
-numeração. A nº 184 é de novembro de 2025, e nenhuma nº 200/2026 foi
-localizada até 24/12/2026.
+30/12/2026: da **nº 185**, de 09/03/2026, à **nº 200**, de 28/12/2026
+(DOU extra de 29/12/2026) — 16 resoluções, série contínua, sem lacuna de
+numeração. A nº 184 é de novembro de 2025.
 
 Cada página traz ficha da resolução (número, DOU, ementa literal, normas
 alteradas/revogadas), explicação em linguagem simples, detalhamento artigo a
@@ -28,8 +27,10 @@ dezembro/2026, identificado como fora do texto da nº 196.
 > Comunicado Conjunto RFB/CGIBS de 23/12/2026, a cobrança de CBS, IBS e
 > Imposto Seletivo começa em **01/03/2027**, com destaque apenas em teste até
 > 28/02/2027 e exceção expressa do Simples puro. Efeitos de 01/01/2027
-> escritos nas resoluções devem ser relidos com esse marco; a composição do
-> DAS de janeiro e fevereiro de 2027 segue em aberto em 27/12/2026.
+> escritos nas resoluções devem ser relidos com esse marco. Em 30/12/2026, a
+> Resolução CGSN nº 200/2026 entrou no site: ela suspende de 01/01 a
+> 28/02/2027 os dispositivos das nº 186, 190, 196 e 199 ligados ao IBS/CBS,
+> e o DAS de janeiro e fevereiro de 2027 segue a tributação de 31/12/2026.
 
 ## Como abrir localmente
 
@@ -42,7 +43,7 @@ python3 tools/build_site.py
 
 ## Estrutura
 
-- `index.html` — página inicial, com busca e cards das 15 resoluções.
+- `index.html` — página inicial, com busca e cards das 16 resoluções.
 - `resolucoes/` — páginas geradas de cada resolução.
 - `docs/resolucoes/` — textos-fonte em Markdown; `docs/linha-do-tempo.md`,
   `docs/glossario.md` e `docs/fontes.md` — páginas de apoio.
@@ -74,7 +75,7 @@ dos atos normativos.
 
 ## Ressalvas
 
-- Conteúdo informativo, atualizado em 27/12/2026. Não substitui o texto
+- Conteúdo informativo, atualizado em 30/12/2026. Não substitui o texto
   oficial do DOU, a análise do contador nem a orientação da administração
   tributária.
 - As tabelas completas de alíquotas e partilha dos anexos da Resolução CGSN

@@ -2,6 +2,8 @@
 
 > Análise didática para estudo e leitura posterior, incluída em 24/12/2026. Sem inventar: texto da norma, interpretação e lacuna vêm separados.
 
+> **Atualização de 30/12/2026:** a Resolução CGSN nº 200/2026, de 28/12/2026 (DOU extra de 29/12/2026), suspendeu de 01/01 a 28/02/2027 os dispositivos das nº 186, 190, 196 e 199 ligados ao IBS/CBS; o DAS de janeiro e fevereiro de 2027 segue a tributação vigente em 31/12/2026. Os registros desta página sobre o DAS do bimestre em aberto valem como histórico até 24/12/2026. Ver a página da nº 200.
+
 ## Ficha da resolução
 
 | Campo | Informação |

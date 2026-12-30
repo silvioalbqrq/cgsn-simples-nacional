@@ -11,8 +11,8 @@ import html, re, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://silvioalbqrq.github.io/cgsn-simples-nacional/'
-ATUALIZADO = '27/12/2026'
-FEATURED = {186, 190, 196, 199}  # marcos do ano, card verde na inicial
+ATUALIZADO = '30/12/2026'
+FEATURED = {186, 190, 196, 199, 200}  # marcos do ano, card verde na inicial
 
 def inline(s):
     s = html.escape(s)
@@ -125,7 +125,7 @@ def footer(prefix):
 
 def page(title, body, prefix='', active='inicio', desc=None, path=''):
     if not desc:
-        desc = 'Análise didática e detalhada das Resoluções do Comitê Gestor do Simples Nacional (CGSN) de 2026, da nº 185 à nº 199, para estudo e leitura posterior.'
+        desc = 'Análise didática e detalhada das Resoluções do Comitê Gestor do Simples Nacional (CGSN) de 2026, da nº 185 à nº 200, para estudo e leitura posterior.'
     desc = desc[:160].rsplit(' ', 1)[0] if len(desc) > 160 else desc
     t, d = html.escape(title), html.escape(desc)
     seo = ''
@@ -259,9 +259,12 @@ a nº 184 é de novembro de 2025 — e, até {ATUALIZADO}, a última localizada 
 efeitos a partir de 01/01/2027; pelo Comunicado Conjunto RFB/CGIBS de 23/12/2026,
 a cobrança de CBS e IBS começa em <strong class="hl">01/03/2027</strong>,
 com destaque apenas em teste até 28/02/2027 e exceção expressa do Simples puro.
-Prazos de 2027 devem ser relidos com esse marco, sem presumir revogação de
-dispositivo algum — e a composição do DAS de janeiro e fevereiro de 2027 segue
-em aberto.</p>
+E a <strong class="hl">Resolução CGSN nº 200/2026</strong>, de 28/12/2026
+(DOU extra de 29/12/2026), suspendeu de 01/01 a 28/02/2027 os dispositivos das
+nº 186, 190, 196 e 199 ligados ao IBS/CBS: no bimestre vale a tributação de
+31/12/2026, inclusive os Anexos I a V da Resolução nº 140/2018 — o DAS de
+janeiro e fevereiro de 2027 está resolvido. O fim do regime de caixa não foi
+suspenso.</p>
 <div class="stats">
 <div><b>{len(resolucoes)}</b><span>Resoluções analisadas</span></div>
 <div><b>{primeira}</b><span>Primeira de 2026</span></div>
@@ -274,9 +277,10 @@ em aberto.</p>
 <p class="sec-sub">Em ordem de numeração: prorrogações por calamidade, opção pelo
 Simples e pelo regime regular de IBS/CBS para 2027, NFS-e nacional, a incorporação
 do IBS e da CBS ao regulamento (Resolução CGSN nº 140/2018), arrecadação e partilha,
-MEI de 2027, regimento interno e notas técnicas. Os cards em verde são os marcos
+MEI de 2027, regimento interno, notas técnicas e a suspensão de janeiro e
+fevereiro de 2027 (nº 200). Os cards em verde são os marcos
 do ano. Busque por número, tema ou palavra da ementa.</p>
-<search class="search"><label for="busca" class="visually-hidden">Buscar nas resoluções</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: 196, MEI, NFS-e, opção, caixa, calamidade)"></search><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
+<search class="search"><label for="busca" class="visually-hidden">Buscar nas resoluções</label><input id="busca" type="search" aria-describedby="busca-resultado" placeholder="Buscar por número, tema ou palavra da ementa… (ex.: 200, suspensão, MEI, NFS-e, opção, caixa, calamidade)"></search><p id="busca-resultado" class="search-count" role="status" aria-live="polite"></p>
 <div class="grid" id="grid-resolucoes">{cards(resolucoes)}</div>
 </section>
 
@@ -287,7 +291,10 @@ do ano. Busque por número, tema ou palavra da ementa.</p>
 23/12/2026 mantiveram os tributos atuais até 28/02/2027, com destaque de CBS/IBS
 apenas em teste nesse período e exceção expressa para o Simples puro. As
 resoluções deste site que falam em efeitos de 01/01/2027 foram escritas antes
-desse marco: cada página traz o alerta onde isso importa. Veja a
+desse marco: cada página traz o alerta onde isso importa. E a Resolução CGSN
+nº 200/2026 suspendeu, de 01/01 a 28/02/2027, os dispositivos das nº 186, 190,
+196 e 199 ligados ao IBS/CBS — DAS do bimestre com a tributação de 31/12/2026.
+Veja a
 <a href="linha-do-tempo.html">linha do tempo</a> e as
 <a href="fontes.html">fontes oficiais</a>.</p>
 </div></section>

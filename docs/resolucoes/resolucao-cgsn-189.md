@@ -2,6 +2,8 @@
 
 > Análise didática para estudo e leitura posterior, incluída em 24/12/2026. Sem inventar: texto da norma, interpretação e lacuna vêm separados.
 
+> **Atualização de 30/12/2026:** a Resolução CGSN nº 200/2026, de 28/12/2026 (DOU extra de 29/12/2026), suspendeu de 01/01 a 28/02/2027 os dispositivos das nº 186, 190, 196 e 199 ligados ao IBS/CBS; o DAS de janeiro e fevereiro de 2027 segue a tributação vigente em 31/12/2026. Os registros desta página sobre o DAS do bimestre em aberto valem como histórico até 24/12/2026. Ver a página da nº 200.
+
 > **Atenção de leitura:** esta resolução foi **revogada expressamente pela Resolução CGSN nº 191/2026** (art. 2º), com efeitos imediatos a partir da publicação desta última, em 10/08/2026 — ou seja, **antes** da data em que a nº 189 entraria em vigor (01/09/2026). Ela nunca produziu efeitos práticos. A página existe para estudo da sequência normativa: o conteúdo dela foi reeditado, com ajustes e nova data (01/11/2026), pela Resolução CGSN nº 191/2026. Quem procura a regra vigente deve ler a página da nº 191.
 
 ## Ficha da resolução

@@ -1,5 +1,21 @@
 # Histórico de mudanças
 
+## 30/12/2026 (Resolução CGSN nº 200/2026)
+
+- Página nova da Resolução CGSN nº 200, de 28/12/2026 (DOU extra de
+  29/12/2026, Edição 244-B, Seção 1 - Extra B, Página 19), incluída em
+  30/12/2026 no mesmo padrão das existentes, com card em verde na inicial:
+  suspensão de 01/01 a 28/02/2027 dos dispositivos das nº 186, 190, 196 e
+  199 ligados ao IBS/CBS, DAS do bimestre com a tributação de 31/12/2026
+  (Anexos I a V da Resolução nº 140/2018), opções já exercidas mantidas e
+  fim do regime de caixa não suspenso. Lacuna de leitura direta do texto
+  integral registrada na página, com link para o texto oficial.
+- Série atualizada para nº 185 a 200 (16 resoluções): título, contadores,
+  painel, busca, linha do tempo, glossário (suspensão temporária de
+  eficácia), fontes, README e sitemap datados de 30/12/2026. Páginas
+  históricas que registravam o DAS de janeiro/fevereiro de 2027 em aberto
+  ganharam aviso datado, sem reescrita da análise.
+
 ## 27/12/2026 (roteiro prático da Resolução nº 196/2026)
 
 - Card e página da Resolução CGSN nº 196/2026 atualizados em 27/12/2026 com

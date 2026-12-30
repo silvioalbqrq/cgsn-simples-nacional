@@ -1,6 +1,6 @@
 # Glossário — Resoluções CGSN de 2026
 
-> Termos que aparecem nas resoluções de 2026, em linguagem simples. Incluído em 24/12/2026. O glossário explica o termo; quem manda é o texto da norma citada em cada página.
+> Termos que aparecem nas resoluções de 2026, em linguagem simples. Incluído em 24/12/2026 e atualizado em 30/12/2026 (suspensão temporária de eficácia, Resolução nº 200/2026). O glossário explica o termo; quem manda é o texto da norma citada em cada página.
 
 ## Órgãos e normas
 
@@ -32,6 +32,8 @@
 - **DASN-Simei.** Declaração Anual Simplificada do MEI. A partir de 2027, pode servir como documento fiscal eletrônico nas vendas e serviços do MEI a pessoa física não inscrita no CNPJ (nº 195).
 - **Parcelamento.** Pagamento parcelado de débitos do Simples/Simei, administrado pela Receita Federal ou pela PGFN. Prazos de parcelas foram prorrogados por calamidade nas nº 185 e 187.
 - **Calamidade pública.** Situação oficialmente decretada que autoriza prorrogar prazos de pagamento no Simples, nas condições da Resolução nº 140/2018 alteradas pela nº 187.
+
+- **Suspensão temporária de eficácia (incluído em 30/12/2026).** Técnica da Resolução CGSN nº 200/2026: o dispositivo não é revogado, mas fica sem produzir efeitos por prazo certo — de 01/01 a 28/02/2027, para as regras das nº 186, 190, 196 e 199 ligadas ao IBS/CBS. No período, vale a sistemática anterior (tributação de 31/12/2026); encerrado o prazo, os efeitos voltam em 01/03/2027.
 
 ## Documentos e Reforma Tributária
 
